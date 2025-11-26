@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: bot-socavones
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python bot_socavones.py
+    envVars:
+      - key: TOKEN
+        value: "8185967111:AAHy88NlOt40VxcCrX0k7wUodUivejy00nk"  # Usa tu NUEVO token
+      - key: ADMIN_USERS
+        value: "1305716256"  # Tu ID real de Telegram
+      - key: IMGBB_API_KEY
+        value: "tu_api_key_de_imgbb_aqui"
